@@ -92,18 +92,18 @@ DJANGO_ASSIGNMENT/
 ### 1. Clone the repository
 
 ### 2. Create virtual environment
-python -m venv venv
-venv\Scripts\activate 
+- python -m venv venv
+- venv\Scripts\activate 
 
 ### 3. Install dependencies
-pip install -r requirements.txt
+- pip install -r requirements.txt
 
 ### 4. Run migrations
-python manage.py makemigrations
-python manage.py migrate
+- python manage.py makemigrations
+- python manage.py migrate
 
 ### 5. Run server
-python manage.py runserver
+- python manage.py runserver
 
 
 ---
@@ -161,7 +161,7 @@ If a flag is marked as **irrelevant**, it will not reappear in future scans unle
 - If status is irrelevant:
   - Only recreate if:
     content.last_updated > last_reviewed_at
-    
+
 ---
 
 ## Testing Workflow
