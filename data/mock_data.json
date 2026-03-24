@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Django REST Framework Tutorial",
+    "body": "Learn how to build APIs using Django and DRF.",
+    "source": "Tech Blog",
+    "last_updated": "2026-03-20T10:00:00Z"
+  },
+  {
+    "title": "Python Automation Scripts",
+    "body": "Automate tasks using Python scripts and cron jobs.",
+    "source": "Dev Guide",
+    "last_updated": "2026-03-21T12:00:00Z"
+  },
+  {
+    "title": "Data Pipeline Design",
+    "body": "Build scalable data pipelines using Airflow.",
+    "source": "Data Engineering Blog",
+    "last_updated": "2026-03-22T08:00:00Z"
+  },
+  {
+    "title": "Cooking Pasta",
+    "body": "Best pasta recipes for beginners.",
+    "source": "Food Blog",
+    "last_updated": "2026-03-20T09:00:00Z"
+  }
+]
